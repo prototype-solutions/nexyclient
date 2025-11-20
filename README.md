@@ -6,7 +6,7 @@ lightly obfuscated, might post the transformers for Naruumi later
 **download: https://mega.nz/file/rnQgTbrL#jT_EfuYoskMEWPokQC0rJDvkvfq-HvhFrXW5Iq_hR8w** <br/>
 
 # reasons
-selling vibecoded clients
+pure shitcode, stealing code and vibecoding (especially on the prot)
 
 
 # notes
